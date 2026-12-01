@@ -1,0 +1,7 @@
+/.tools/
+/build*/
+/models/cache/
+/results/local/
+__pycache__/
+*.nsys-rep
+*.ncu-rep

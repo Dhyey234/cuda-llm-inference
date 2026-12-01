@@ -1,0 +1,12 @@
+{
+  "qwen": {
+    "config.json": "479dcf0c5286339e41ad3992cd08ae88a467c4187587936248e2b7c96283484b",
+    "model.safetensors": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+  },
+  "tiny": {
+    "config.json": "fb762c604de61abf16655fb911b401743d5c992540389e8fe16a05769da3831b",
+    "model.safetensors": "8e291ca975614c7d76c01610e753eaa64e4563e9796c0b0791310333893e0ebb",
+    "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+  }
+}
