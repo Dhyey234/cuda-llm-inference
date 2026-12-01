@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "platform": "NVIDIA GeForce RTX 3050 Ti Laptop GPU (4 GiB), WSL2",
+  "experiment_date": "2026-11-30",
+  "aggregation": "Request figures use seven trials after two warmups, with sixteen timed decode steps per trial.",
+  "metrics": [
+    {
+      "metric": "decode_tokens_per_s",
+      "value": 160.7664,
+      "unit": "tokens/s",
+      "basis": "measured",
+      "source": "results/qwen-vector.csv",
+      "row": {
+        "format": "q4",
+        "kernel": "vector-quant",
+        "prompt_tokens": 128,
+        "selection": "device",
+        "attention": "classic"
+      }
+    },
+    {
+      "metric": "ttft_ms",
+      "value": 244.0721,
+      "unit": "ms",
+      "basis": "measured",
+      "source": "results/qwen-vector.csv",
+      "row": {
+        "format": "q4",
+        "kernel": "vector-quant",
+        "prompt_tokens": 128,
+        "selection": "device",
+        "attention": "classic"
+      }
+    },
+    {
+      "metric": "peak_bytes",
+      "value": 310.6763,
+      "unit": "MiB",
+      "basis": "measured",
+      "source": "results/qwen-vector.csv",
+      "row": {
+        "format": "q4",
+        "kernel": "vector-quant",
+        "prompt_tokens": 128,
+        "selection": "device",
+        "attention": "classic"
+      }
+    },
+    {
+      "metric": "peak_bytes",
+      "value": 1890.5791,
+      "unit": "MiB",
+      "basis": "measured",
+      "source": "results/qwen.csv",
+      "row": {
+        "format": "f32",
+        "kernel": "tiled",
+        "prompt_tokens": 128,
+        "selection": "device",
+        "attention": "classic"
+      }
+    },
+    {
+      "metric": "ttft_ms",
+      "value": 163.1488,
+      "unit": "ms",
+      "basis": "measured",
+      "source": "results/qwen.csv",
+      "row": {
+        "format": "f16",
+        "kernel": "tiled",
+        "prompt_tokens": 128,
+        "selection": "device",
+        "attention": "classic"
+      }
+    },
+    {
+      "metric": "median_us",
+      "value": 1549.073,
+      "unit": "us",
+      "basis": "measured",
+      "source": "results/kernels-vector.csv",
+      "row": {
+        "kernel": "vector_q4",
+        "m": 1,
+        "n": 151936,
+        "k": 896
+      }
+    },
+    {
+      "metric": "median_us",
+      "value": 2354.722,
+      "unit": "us",
+      "basis": "measured",
+      "source": "results/kernels-vector.csv",
+      "row": {
+        "kernel": "optimized_q4",
+        "m": 1,
+        "n": 151936,
+        "k": 896
+      }
+    }
+  ],
+  "qualifications": [
+    "Peak bytes count NanoInfer's live device allocations, including temporary packing buffers.",
+    "The FP32 and vector-quant request rows come from separate runs on the same host.",
+    "Kernel figures summarize eleven CUDA event batches of thirty repetitions after ten warmup calls.",
+    "The roofline uses a nominal FP32 compute ceiling and a measured copy bandwidth.",
+    "Output accuracy depends on the model, prompt, and precision. See results/verification.json."
+  ]
+}

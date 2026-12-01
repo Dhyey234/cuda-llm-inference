@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 510"
+ role="img" aria-label="NanoInfer transformer" font-family="system-ui, sans-serif">
+ <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+ <path d="M0 0 L7 3.5 L0 7Z" fill="#7ab6ff"/></marker></defs>
+<rect width="920" height="100%" fill="#101a2b"/>
+<text x="36" y="52" fill="#f5f8fb" font-size="29" text-anchor="start">NanoInfer transformer</text>
+<text x="36" y="84" fill="#d4dff0" font-size="16" text-anchor="start">Batch-one causal decoder • Qwen2.5-0.5B path</text>
+<rect x="36" y="135" width="139" height="64" rx="9" fill="#1b2a40" stroke="#7ab6ff" stroke-width="1.5"/>
+<text x="105.5" y="163.0" fill="#f5f8fb" font-size="16" text-anchor="middle">Embedding</text>
+<text x="105.5" y="184.0" fill="#d4dff0" font-size="13" text-anchor="middle">tokens → 896</text>
+<rect x="220" y="135" width="139" height="64" rx="9" fill="#1b2a40" stroke="#7ab6ff" stroke-width="1.5"/>
+<text x="289.5" y="163.0" fill="#f5f8fb" font-size="16" text-anchor="middle">RMSNorm</text>
+<text x="289.5" y="184.0" fill="#d4dff0" font-size="13" text-anchor="middle">attention input</text>
+<rect x="404" y="135" width="145" height="64" rx="9" fill="#1b2a40" stroke="#7ab6ff" stroke-width="1.5"/>
+<text x="476.5" y="163.0" fill="#f5f8fb" font-size="16" text-anchor="middle">Q / K / V</text>
+<text x="476.5" y="184.0" fill="#d4dff0" font-size="13" text-anchor="middle">biased projections</text>
+<rect x="596" y="135" width="286" height="64" rx="9" fill="#1b2a40" stroke="#6af0ce" stroke-width="1.5"/>
+<text x="739.0" y="163.0" fill="#f5f8fb" font-size="16" text-anchor="middle">RoPE, K/V append, causal GQA</text>
+<text x="739.0" y="184.0" fill="#d4dff0" font-size="13" text-anchor="middle">14 query heads share 2 KV heads</text>
+<path d="M 175 167 L 218 167" fill="none" stroke="#7ab6ff" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 359 167 L 402 167" fill="none" stroke="#7ab6ff" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 549 167 L 594 167" fill="none" stroke="#7ab6ff" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 738 199 L 738 235" fill="none" stroke="#7ab6ff" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="596" y="237" width="286" height="64" rx="9" fill="#1b2a40" stroke="#7ab6ff" stroke-width="1.5"/>
+<text x="739.0" y="265.0" fill="#f5f8fb" font-size="16" text-anchor="middle">Attention output and residual</text>
+<text x="739.0" y="286.0" fill="#d4dff0" font-size="13" text-anchor="middle">896 channels</text>
+<path d="M 596 269 L 550 269" fill="none" stroke="#7ab6ff" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="404" y="237" width="145" height="64" rx="9" fill="#1b2a40" stroke="#7ab6ff" stroke-width="1.5"/>
+<text x="476.5" y="265.0" fill="#f5f8fb" font-size="16" text-anchor="middle">RMSNorm</text>
+<text x="476.5" y="286.0" fill="#d4dff0" font-size="13" text-anchor="middle">MLP input</text>
+<path d="M 404 269 L 360 269" fill="none" stroke="#7ab6ff" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="220" y="237" width="139" height="64" rx="9" fill="#1b2a40" stroke="#7ab6ff" stroke-width="1.5"/>
+<text x="289.5" y="265.0" fill="#f5f8fb" font-size="16" text-anchor="middle">SwiGLU MLP</text>
+<text x="289.5" y="286.0" fill="#d4dff0" font-size="13" text-anchor="middle">896 → 4864 → 896</text>
+<path d="M 220 269 L 177 269" fill="none" stroke="#7ab6ff" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="36" y="237" width="139" height="64" rx="9" fill="#1b2a40" stroke="#7ab6ff" stroke-width="1.5"/>
+<text x="105.5" y="265.0" fill="#f5f8fb" font-size="16" text-anchor="middle">Residual add</text>
+<text x="105.5" y="286.0" fill="#d4dff0" font-size="13" text-anchor="middle">next layer</text>
+<path d="M 106 301 L 106 356" fill="none" stroke="#6af0ce" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="36" y="358" width="319" height="67" rx="9" fill="#1b2a40" stroke="#7ab6ff" stroke-width="1.5"/>
+<text x="195.5" y="387.5" fill="#f5f8fb" font-size="16" text-anchor="middle">Final RMSNorm and vocabulary projection</text>
+<text x="195.5" y="408.5" fill="#d4dff0" font-size="13" text-anchor="middle">151,936 logits from one token row</text>
+<path d="M 355 390 L 400 390" fill="none" stroke="#7ab6ff" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="403" y="358" width="290" height="67" rx="9" fill="#1b2a40" stroke="#f0bc6a" stroke-width="1.5"/>
+<text x="548.0" y="387.5" fill="#f5f8fb" font-size="16" text-anchor="middle">Select next token</text>
+<text x="548.0" y="408.5" fill="#d4dff0" font-size="13" text-anchor="middle">host sampling or CUDA argmax</text>
+<text x="37" y="470" fill="#d4dff0" font-size="16" text-anchor="start">Repeat the attention and MLP block 24 times before the vocabulary projection.</text>
+</svg>

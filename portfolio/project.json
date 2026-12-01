@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "slug": "nanoinfer",
+  "name": "NanoInfer",
+  "summary": "Native C++ and CUDA decoder inference with independently verified logits, custom projection and attention kernels, and measured precision trade-offs on a 4 GB laptop GPU.",
+  "platform": "NVIDIA GeForce RTX 3050 Ti Laptop GPU, WSL2",
+  "models": [
+    "TinyStories Llama 15M",
+    "Qwen2.5-0.5B"
+  ],
+  "technologies": [
+    "C++17",
+    "CUDA",
+    "WMMA",
+    "CMake",
+    "NumPy"
+  ],
+  "files": {
+    "case_study": "CASE_STUDY.md",
+    "benchmark_data": "benchmarks.json",
+    "architecture": "architecture.svg",
+    "reproduction": "REPRODUCE.md"
+  },
+  "credits": "Initial repository, implementation, and measurement artifacts produced with Codex.",
+  "visuals": [
+    "visuals/context-scaling.svg",
+    "visuals/precision-tradeoffs.svg",
+    "visuals/kernel-performance.svg",
+    "visuals/roofline.svg",
+    "visuals/kv-cache.svg"
+  ]
+}

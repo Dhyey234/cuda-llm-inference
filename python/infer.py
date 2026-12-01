@@ -32,6 +32,7 @@ def main():
     parser.add_argument("--top-p", type=float, default=1)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--chunk", type=int, default=32)
+    parser.add_argument("--kernel", choices=("naive", "tiled", "vector-quant"), default="tiled")
     parser.add_argument("--selection", choices=("host", "device"), default="host")
     parser.add_argument("--attention", choices=("classic", "online"), default="classic")
     args = parser.parse_args()
@@ -41,7 +42,7 @@ def main():
     cmd = [str(args.binary.resolve()), "--model", str(folder / "model.nano"),
            "--tokens", ",".join(map(str, tokens))]
     for option in ("backend", "format", "new_tokens", "context", "temperature", "top_k", "top_p",
-                   "seed", "chunk", "attention", "selection"):
+                   "seed", "chunk", "attention", "selection", "kernel"):
         cmd += ["--" + option.replace("_", "-"), str(getattr(args, option))]
     result = json.loads(subprocess.check_output(cmd, text=True))
     print(decode(tokens + result["tokens"]))

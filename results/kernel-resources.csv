@@ -1,0 +1,11 @@
+kernel,format,threads_per_block,registers_per_thread,static_shared_bytes,stack_bytes,local_bytes,source
+tiled_project,f32,256,36,2112,0,0,cuobjdump_sm86
+tensor_project,f16,32,40,2048,0,0,cuobjdump_sm86
+matvec,f32,128,40,0,0,0,cuobjdump_sm86
+matvec,f16,128,38,0,0,0,cuobjdump_sm86
+matvec,q8,128,48,0,0,0,cuobjdump_sm86
+quant_matvec,q8,128,40,0,0,0,cuobjdump_sm86
+matvec,q4,128,39,0,0,0,cuobjdump_sm86
+quant_matvec,q4,128,39,0,0,0,cuobjdump_sm86
+attention_online,f32,128,40,24,0,0,cuobjdump_sm86
+attention_values,f32,128,40,0,0,0,cuobjdump_sm86

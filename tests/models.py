@@ -83,6 +83,15 @@ def run(alias, binary, cpu_only):
             raise AssertionError(f"{fmt}: {measured}, permitted RMSE={rmse}")
         records[fmt] = measured
 
+    records["vector_quant"] = {}
+    for fmt in ("q8", "q4"):
+        scalar, tokens_scalar, _ = native(binary, folder, tokens, 128, format=fmt, new_tokens=5)
+        vector, tokens_vector, _ = native(binary, folder, tokens, 128, format=fmt,
+                                          kernel="vector-quant", new_tokens=5)
+        if tokens_scalar != tokens_vector:
+            raise AssertionError(f"{fmt}: vectorization changed the selected test sequence")
+        records["vector_quant"][fmt] = assert_close(fmt + " vector parity", scalar, vector, 0.002)
+
     # Exercise updates through several chunks, then compare to a fresh full-prefix forward.
     length = 256 if alias == "tiny" else 1025
     long_tokens = (tokens * (1 + length // len(tokens)))[:length]

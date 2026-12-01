@@ -1,0 +1,5 @@
+model,engine,format,kernel,attention,prompt_tokens,generated_tokens,selection,prefill_tokens_per_s,ttft_ms,ttft_p95_ms,decode_tokens_per_s,decode_step_ms,decode_step_p95_ms,load_ms,peak_bytes,allocated_bytes
+qwen,nano-cuda,q8,vector-quant,classic,32,17,device,539.1716729177725,59.350799,68.0462,141.5140244068707,6.40065,9.8533,2886.48869,572748288,559746052
+qwen,nano-cuda,q4,vector-quant,classic,32,17,device,544.6122530949293,58.7577,63.843799,155.62809554008786,5.55395,9.5035,2505.85479,325767680,312765444
+qwen,nano-cuda,q8,vector-quant,classic,128,17,device,478.53026129666387,267.486196,293.743695,141.19171347951465,6.85735,8.0224,1847.26527,572748288,562277380
+qwen,nano-cuda,q4,vector-quant,classic,128,17,device,524.4358422398655,244.0721,250.242896,160.76637330152838,6.0262,7.2731,1564.91888,325767680,315296772

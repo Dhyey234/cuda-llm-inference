@@ -1,0 +1,6 @@
+CUDA 12.8.93, sm_86, CUDA Toolkit cuobjdump 12.8.90.
+Excerpt from the compiled tensor_project function.
+Reproduce with cuobjdump --dump-sass build/nanoinfer and search for HMMA.
+
+        /*10a0*/                   HMMA.16816.F32 R8, R16.reuse, R20, R8 ;
+        /*10b0*/                   HMMA.16816.F32 R12, R16, R22, R12 ;

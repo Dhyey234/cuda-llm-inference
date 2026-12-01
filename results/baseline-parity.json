@@ -1,0 +1,167 @@
+[
+  {
+    "model": "qwen",
+    "prompt_tokens": 32,
+    "generated_tokens": 17,
+    "input_and_output_ids_match": true,
+    "runs": [
+      {
+        "file": "qwen-cpu.json",
+        "engine": "nano-cpu",
+        "projection": "tiled",
+        "attention": "classic",
+        "selection": "host"
+      },
+      {
+        "file": "qwen-host.json",
+        "engine": "nano-cuda",
+        "projection": "tiled",
+        "attention": "classic",
+        "selection": "host"
+      },
+      {
+        "file": "qwen-llama.json",
+        "engine": "llama.cpp",
+        "projection": "library",
+        "attention": "classic",
+        "selection": "host"
+      },
+      {
+        "file": "qwen-torch.json",
+        "engine": "pytorch-sdpa",
+        "projection": "library",
+        "attention": "sdpa",
+        "selection": "device"
+      },
+      {
+        "file": "qwen.json",
+        "engine": "nano-cuda",
+        "projection": "tiled",
+        "attention": "classic",
+        "selection": "device"
+      }
+    ]
+  },
+  {
+    "model": "qwen",
+    "prompt_tokens": 128,
+    "generated_tokens": 17,
+    "input_and_output_ids_match": true,
+    "runs": [
+      {
+        "file": "qwen-host.json",
+        "engine": "nano-cuda",
+        "projection": "tiled",
+        "attention": "classic",
+        "selection": "host"
+      },
+      {
+        "file": "qwen-llama.json",
+        "engine": "llama.cpp",
+        "projection": "library",
+        "attention": "classic",
+        "selection": "host"
+      },
+      {
+        "file": "qwen-torch.json",
+        "engine": "pytorch-sdpa",
+        "projection": "library",
+        "attention": "sdpa",
+        "selection": "device"
+      },
+      {
+        "file": "qwen.json",
+        "engine": "nano-cuda",
+        "projection": "tiled",
+        "attention": "classic",
+        "selection": "device"
+      }
+    ]
+  },
+  {
+    "model": "tiny",
+    "prompt_tokens": 32,
+    "generated_tokens": 17,
+    "input_and_output_ids_match": true,
+    "runs": [
+      {
+        "file": "tiny-torch.json",
+        "engine": "pytorch-sdpa",
+        "projection": "library",
+        "attention": "sdpa",
+        "selection": "device"
+      },
+      {
+        "file": "tiny.json",
+        "engine": "nano-cpu",
+        "projection": "tiled",
+        "attention": "classic",
+        "selection": "host"
+      },
+      {
+        "file": "tiny.json",
+        "engine": "nano-cuda",
+        "projection": "naive",
+        "attention": "classic",
+        "selection": "host"
+      },
+      {
+        "file": "tiny.json",
+        "engine": "nano-cuda",
+        "projection": "tiled",
+        "attention": "classic",
+        "selection": "host"
+      },
+      {
+        "file": "tiny.json",
+        "engine": "nano-cuda",
+        "projection": "tiled",
+        "attention": "online",
+        "selection": "host"
+      }
+    ]
+  },
+  {
+    "model": "tiny",
+    "prompt_tokens": 128,
+    "generated_tokens": 17,
+    "input_and_output_ids_match": true,
+    "runs": [
+      {
+        "file": "tiny-torch.json",
+        "engine": "pytorch-sdpa",
+        "projection": "library",
+        "attention": "sdpa",
+        "selection": "device"
+      },
+      {
+        "file": "tiny.json",
+        "engine": "nano-cpu",
+        "projection": "tiled",
+        "attention": "classic",
+        "selection": "host"
+      },
+      {
+        "file": "tiny.json",
+        "engine": "nano-cuda",
+        "projection": "naive",
+        "attention": "classic",
+        "selection": "host"
+      },
+      {
+        "file": "tiny.json",
+        "engine": "nano-cuda",
+        "projection": "tiled",
+        "attention": "classic",
+        "selection": "host"
+      },
+      {
+        "file": "tiny.json",
+        "engine": "nano-cuda",
+        "projection": "tiled",
+        "attention": "online",
+        "selection": "host"
+      }
+    ]
+  }
+]

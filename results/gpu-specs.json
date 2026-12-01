@@ -1,0 +1,7 @@
+{
+  "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "cuda_cores": 2560,
+  "memory_bus_bits": 128,
+  "advertised_max_boost_mhz": 1695,
+  "source": "https://www.nvidia.com/en-eu/geforce/laptops/30-series/"
+}

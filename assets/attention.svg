@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 476"
+ role="img" aria-label="Causal attention" font-family="system-ui, sans-serif">
+ <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+ <path d="M0 0 L7 3.5 L0 7Z" fill="#7ab6ff"/></marker></defs>
+<rect width="920" height="100%" fill="#101a2b"/>
+<text x="36" y="52" fill="#f5f8fb" font-size="29" text-anchor="start">Causal attention</text>
+<text x="36" y="84" fill="#d4dff0" font-size="16" text-anchor="start">Scaled query–key scores within the visible prefix</text>
+<rect x="105" y="140" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="140" y="140" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="175" y="140" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="210" y="140" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="245" y="140" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="280" y="140" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="315" y="140" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="105" y="175" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="140" y="175" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="175" y="175" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="210" y="175" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="245" y="175" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="280" y="175" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="315" y="175" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="105" y="210" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="140" y="210" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="175" y="210" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="210" y="210" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="245" y="210" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="280" y="210" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="315" y="210" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="105" y="245" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="140" y="245" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="175" y="245" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="210" y="245" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="245" y="245" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="280" y="245" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="315" y="245" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="105" y="280" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.93"/>
+<rect x="140" y="280" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.93"/>
+<rect x="175" y="280" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.93"/>
+<rect x="210" y="280" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.93"/>
+<rect x="245" y="280" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.93"/>
+<rect x="280" y="280" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="315" y="280" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="105" y="315" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="140" y="315" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="175" y="315" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="210" y="315" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="245" y="315" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="280" y="315" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="315" y="315" width="29" height="29" rx="3" fill="#51657f" fill-opacity="0.23"/>
+<rect x="105" y="350" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="140" y="350" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="175" y="350" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="210" y="350" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="245" y="350" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="280" y="350" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<rect x="315" y="350" width="29" height="29" rx="3" fill="#6af0ce" fill-opacity="0.52"/>
+<text x="109" y="410" fill="#d4dff0" font-size="16" text-anchor="start">key position →</text>
+<text x="36" y="291" fill="#d4dff0" font-size="13" text-anchor="start">query ↓</text>
+<path d="M 354 298 L 422 298" fill="none" stroke="#7ab6ff" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="425" y="217" width="445" height="80" rx="9" fill="#1b2a40" stroke="#7ab6ff" stroke-width="1.5"/>
+<text x="647.5" y="253.0" fill="#f5f8fb" font-size="16" text-anchor="middle">Stable softmax over the visible keys</text>
+<text x="647.5" y="274.0" fill="#d4dff0" font-size="13" text-anchor="middle">subtract the visible maximum, then normalize</text>
+<path d="M 649 297 L 649 330" fill="none" stroke="#7ab6ff" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="425" y="333" width="445" height="77" rx="9" fill="#1b2a40" stroke="#6af0ce" stroke-width="1.5"/>
+<text x="647.5" y="367.5" fill="#f5f8fb" font-size="16" text-anchor="middle">Weighted sum of visible values</text>
+<text x="647.5" y="388.5" fill="#d4dff0" font-size="13" text-anchor="middle">grouped queries read the same K/V head</text>
+<text x="36" y="446" fill="#d4dff0" font-size="16" text-anchor="start">Online attention combines these stages in a block while iterating over short time tiles.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 478"
+ role="img" aria-label="Where inference data lives" font-family="system-ui, sans-serif">
+ <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+ <path d="M0 0 L7 3.5 L0 7Z" fill="#7ab6ff"/></marker></defs>
+<rect width="920" height="100%" fill="#101a2b"/>
+<text x="36" y="52" fill="#f5f8fb" font-size="29" text-anchor="start">Where inference data lives</text>
+<text x="36" y="84" fill="#d4dff0" font-size="16" text-anchor="start">One CUDA stream orders all dependencies within a sequence</text>
+<text x="43" y="154" fill="#6af0ce" font-size="15" text-anchor="start">Per thread</text>
+<rect x="169" y="124" width="236" height="47" rx="9" fill="#1b2a40" stroke="#7ab6ff" stroke-width="1.5"/>
+<text x="287.0" y="153.5" fill="#f5f8fb" font-size="16" text-anchor="middle">Registers</text>
+<text x="429" y="154" fill="#d4dff0" font-size="15" text-anchor="start">accumulators, rotary pairs, online attention numerator</text>
+<text x="43" y="213" fill="#6af0ce" font-size="15" text-anchor="start">Per block</text>
+<rect x="169" y="183" width="236" height="47" rx="9" fill="#1b2a40" stroke="#7ab6ff" stroke-width="1.5"/>
+<text x="287.0" y="212.5" fill="#f5f8fb" font-size="16" text-anchor="middle">Shared memory</text>
+<text x="429" y="213" fill="#d4dff0" font-size="15" text-anchor="start">GEMM tiles, warp partials, online softmax tile</text>
+<text x="43" y="272" fill="#6af0ce" font-size="15" text-anchor="start">Per SM / GPU</text>
+<rect x="169" y="242" width="236" height="47" rx="9" fill="#1b2a40" stroke="#7ab6ff" stroke-width="1.5"/>
+<text x="287.0" y="271.5" fill="#f5f8fb" font-size="16" text-anchor="middle">L1 and L2 caches</text>
+<text x="429" y="272" fill="#d4dff0" font-size="15" text-anchor="start">hardware-managed cache of recent global reads</text>
+<text x="43" y="331" fill="#6af0ce" font-size="15" text-anchor="start">GPU-wide</text>
+<rect x="169" y="301" width="236" height="47" rx="9" fill="#1b2a40" stroke="#7ab6ff" stroke-width="1.5"/>
+<text x="287.0" y="330.5" fill="#f5f8fb" font-size="16" text-anchor="middle">GDDR6 device memory</text>
+<text x="429" y="331" fill="#d4dff0" font-size="15" text-anchor="start">weights, FP32 KV cache, persistent activations</text>
+<text x="43" y="390" fill="#6af0ce" font-size="15" text-anchor="start">Host</text>
+<rect x="169" y="360" width="236" height="47" rx="9" fill="#1b2a40" stroke="#7ab6ff" stroke-width="1.5"/>
+<text x="287.0" y="389.5" fill="#f5f8fb" font-size="16" text-anchor="middle">CPU RAM / mapped file</text>
+<text x="429" y="390" fill="#d4dff0" font-size="15" text-anchor="start">tokenizer, checkpoint pages, optional sampling and logits</text>
+<text x="43" y="448" fill="#d4dff0" font-size="16" text-anchor="start">Device memory holds the live model. Kernel scratch is reused across all steps.</text>
+</svg>
