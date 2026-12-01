@@ -27,7 +27,7 @@ def main():
     with tempfile.TemporaryDirectory() as folder:
         tmp = Path(folder) / "bad.nano"
         tmp.write_bytes(b"invalid!" + header[8:])
-        reject(args.binary, tmp, "unrecognized NanoInfer model")
+        reject(args.binary, tmp, "unrecognized NANOv001 model")
         tmp.write_bytes(header)
         reject(args.binary, tmp, "truncated model weights")
         changed = bytearray(header)

@@ -1,4 +1,4 @@
-// Optional, standalone llama.cpp baseline. The NanoInfer executable never links this library.
+// Optional, standalone llama.cpp baseline. The native inference executable never links this library.
 #include "llama.h"
 #include "ggml-backend.h"
 

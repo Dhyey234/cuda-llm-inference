@@ -35,7 +35,7 @@ struct Model::Mapping {
 Model::Model(const std::string& path) : mapping_(std::make_unique<Mapping>(path)) {
     const char* header = mapping_->data;
     if (std::memcmp(header, "NANOv001", 8) != 0)
-        throw std::runtime_error("unrecognized NanoInfer model");
+        throw std::runtime_error("unrecognized NANOv001 model");
     const auto read_int = [header](int index) {
         const auto* bytes = reinterpret_cast<const unsigned char*>(header + 8 + 4 * index);
         return std::uint32_t(bytes[0]) | (std::uint32_t(bytes[1]) << 8) |
