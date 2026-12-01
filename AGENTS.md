@@ -1,4 +1,4 @@
-# NanoInfer contributor instructions
+# CUDA-Accelerated LLM Inference Engine contributor instructions
 
 - Work within this repository and keep CUDA compilation to two parallel jobs unless a user asks otherwise.
 - Test CPU and CUDA primitives, then compare model logits and greedy output against the NumPy oracle. Record exact checkpoints, options, sample counts, and hardware for results.

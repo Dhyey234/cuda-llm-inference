@@ -1,6 +1,6 @@
-# NanoInfer on a 4 GiB RTX 3050 Ti Laptop GPU
+# CUDA-Accelerated LLM Inference Engine on a 4 GiB RTX 3050 Ti Laptop GPU
 
-NanoInfer runs two pretrained decoder models through its own C++/CUDA executor. TinyStories 15M provided a small check of model layout, tokenization, and causal state. Qwen2.5-0.5B added grouped-query attention, a roughly 152,000-entry vocabulary, and a meaningful GPU memory budget.
+CUDA-Accelerated LLM Inference Engine runs two pretrained decoder models through its own C++/CUDA executor. TinyStories 15M provided a small check of model layout, tokenization, and causal state. Qwen2.5-0.5B added grouped-query attention, a roughly 152,000-entry vocabulary, and a meaningful GPU memory budget.
 
 ![Transformer architecture](architecture.svg)
 
@@ -14,7 +14,7 @@ The negative result was online attention. It removed global score scratch, but a
 
 ## Résumé wording
 
-- Project description suitable for review. “NanoInfer is a Codex-assisted C++/CUDA transformer inference project that ran Qwen2.5-0.5B on a 4 GiB RTX 3050 Ti Laptop GPU. A fixed 128-token experiment measured 160.8 median decode tokens/s and 310.7 MiB peak tracked allocations with vectorized Q4.”
+- Project description suitable for review. “CUDA-Accelerated LLM Inference Engine is a Codex-assisted C++/CUDA transformer inference project that ran Qwen2.5-0.5B on a 4 GiB RTX 3050 Ti Laptop GPU. A fixed 128-token experiment measured 160.8 median decode tokens/s and 310.7 MiB peak tracked allocations with vectorized Q4.”
 - After personally reproducing the result. “Reproduced and analyzed custom CUDA transformer inference, comparing FP32, Tensor Core FP16, Q8, and Q4 against independent NumPy, PyTorch, and cuBLAS baselines.”
 - After personally completing an extension. State the specific kernel or test you changed, the fixed comparison workloads, and the measured effect.
 

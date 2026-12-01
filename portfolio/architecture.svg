@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 510"
- role="img" aria-label="NanoInfer transformer" font-family="system-ui, sans-serif">
+ role="img" aria-label="Transformer decoder architecture" font-family="system-ui, sans-serif">
  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
  <path d="M0 0 L7 3.5 L0 7Z" fill="#7ab6ff"/></marker></defs>
 <rect width="920" height="100%" fill="#101a2b"/>
-<text x="36" y="52" fill="#f5f8fb" font-size="29" text-anchor="start">NanoInfer transformer</text>
+<text x="36" y="52" fill="#f5f8fb" font-size="29" text-anchor="start">Transformer decoder architecture</text>
 <text x="36" y="84" fill="#d4dff0" font-size="16" text-anchor="start">Batch-one causal decoder • Qwen2.5-0.5B path</text>
 <rect x="36" y="135" width="139" height="64" rx="9" fill="#1b2a40" stroke="#7ab6ff" stroke-width="1.5"/>
 <text x="105.5" y="163.0" fill="#f5f8fb" font-size="16" text-anchor="middle">Embedding</text>

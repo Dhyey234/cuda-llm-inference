@@ -1,4 +1,4 @@
-# Learn NanoInfer by tracing a token
+# Learn CUDA-Accelerated LLM Inference Engine by tracing a token
 
 ## 1. Understand the C++ ownership model
 

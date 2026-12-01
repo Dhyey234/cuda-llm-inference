@@ -5,3 +5,7 @@
 __pycache__/
 *.nsys-rep
 *.ncu-rep
+/.env
+/.env.local
+/.venv/
+*.py[cod]

@@ -1,6 +1,6 @@
 # Post-restart validation · November 30, 2026
 
-NanoInfer reused all three build trees and the cached TinyStories, Qwen, and llama.cpp model files. Ninja reported no work for the CUDA, CPU-only, and CPU sanitizer builds. The checkpoint config, tokenizer, and Safetensors files matched the SHA-256 manifest. The run used Ubuntu 26.04.1 on WSL2 (kernel 6.18.40.1), an Intel Core i7-11370H, and an RTX 3050 Ti Laptop GPU (SM 8.6, 4,096 MiB, driver 596.71). The cached CUDA build used Toolkit 12.8.93 and GCC 13.4.0. The CPU-only build used GCC 15.2.0. [Checkpoint revisions and source hashes](../../models/README.md) · [Build and binary provenance](provenance.json)
+CUDA-Accelerated LLM Inference Engine reused all three build trees and the cached TinyStories, Qwen, and llama.cpp model files. Ninja reported no work for the CUDA, CPU-only, and CPU sanitizer builds. The checkpoint config, tokenizer, and Safetensors files matched the SHA-256 manifest. The run used Ubuntu 26.04.1 on WSL2 (kernel 6.18.40.1), an Intel Core i7-11370H, and an RTX 3050 Ti Laptop GPU (SM 8.6, 4,096 MiB, driver 596.71). The cached CUDA build used Toolkit 12.8.93 and GCC 13.4.0. The CPU-only build used GCC 15.2.0. [Checkpoint revisions and source hashes](../../models/README.md) · [Build and binary provenance](provenance.json)
 
 ## Correctness
 
@@ -8,7 +8,7 @@ Both CPU and CUDA primitive tests passed, as did the CPU-only build and the load
 
 ## Request timing
 
-These are independently measured sessions on the same laptop. The Qwen rows in the first table used batch one, 128 input tokens, chunk size 32, classic attention, device greedy selection, and 17 generated tokens. Two warmups preceded seven measured trials and 16 timed decode steps per trial. The peak figures count NanoInfer's own live CUDA allocations. Input IDs, options, timestamps, and per-step samples are in the JSON files.
+These are independently measured sessions on the same laptop. The Qwen rows in the first table used batch one, 128 input tokens, chunk size 32, classic attention, device greedy selection, and 17 generated tokens. Two warmups preceded seven measured trials and 16 timed decode steps per trial. The peak figures count CUDA-Accelerated LLM Inference Engine's own live CUDA allocations. Input IDs, options, timestamps, and per-step samples are in the JSON files.
 
 | Qwen format | Original TTFT (ms) | Repeat TTFT (ms) | Original decode (tok/s) | Repeat decode (tok/s) | Peak tracked (MiB), both |
 |---|---:|---:|---:|---:|---:|
@@ -21,7 +21,7 @@ These are independently measured sessions on the same laptop. The Qwen rows in t
 
 Vectorized Q4 again delivered the highest median decode throughput in the matrix. Scalar Q4 trailed scalar Q8 in the original session and led it in the repeat. At 1,024 input tokens, online attention again lowered Q4 end-to-end decode throughput, from 107.6 tokens/s with classic attention to 53.4 tokens/s in the repeat. The original pair was 87.5 and 47.1 tokens/s. The sessions used ordinary WSL scheduling and dynamic GPU clocks. The comparison shows the timing variation observed across these two sessions. [Original request evidence](../../BENCHMARKS.md) · [Repeat precision trials](qwen.json) · [Repeat vector trials](qwen-vector.json) · [Repeat context trials](contexts.json)
 
-Across all 41 repeated request configurations, the inputs and generated IDs matched the original, including the independently run PyTorch and llama.cpp baselines. At 128 Qwen input tokens, NanoInfer FP32 host greedy and llama.cpp FP32 measured 69.7 and 71.7 decode tokens/s, respectively. PyTorch SDPA measured 43.7 tokens/s in FP32 and 54.0 in FP16. PyTorch uses a different prefill schedule, cache, and selection path. The one-thread CPU Qwen request at 32 input tokens measured 2.26 decode tokens/s. [Host greedy trials](qwen-host.json) · [llama.cpp trials](qwen-llama.json) · [PyTorch trials](qwen-torch.json) · [CPU trials](qwen-cpu.json)
+Across all 41 repeated request configurations, the inputs and generated IDs matched the original, including the independently run PyTorch and llama.cpp baselines. At 128 Qwen input tokens, CUDA-Accelerated LLM Inference Engine FP32 host greedy and llama.cpp FP32 measured 69.7 and 71.7 decode tokens/s, respectively. PyTorch SDPA measured 43.7 tokens/s in FP32 and 54.0 in FP16. PyTorch uses a different prefill schedule, cache, and selection path. The one-thread CPU Qwen request at 32 input tokens measured 2.26 decode tokens/s. [Host greedy trials](qwen-host.json) · [llama.cpp trials](qwen-llama.json) · [PyTorch trials](qwen-torch.json) · [CPU trials](qwen-cpu.json)
 
 ## CUDA event timing
 

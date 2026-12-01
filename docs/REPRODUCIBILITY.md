@@ -1,6 +1,6 @@
 # Reproducibility
 
-Run from the repository root. The model fetcher verifies the published artifact bytes against the included manifest before conversion. The inference executor needs no network after conversion.
+Run from the repository root. Start with the [native CPU quick start](../README.md#quick-start-on-cpu). It builds and tests C++ primitives independently of CUDA, model weights and Python packages. Activate the pinned Python environment before model preparation or archive checks. A full `scripts/test.sh cpu` needs both prepared models. The CUDA archive can be checked offline with `python3 benchmarks/verify_exports.py --repeat results/restart`. The CUDA setup below and PyTorch/llama.cpp comparisons are optional. The model fetcher verifies the published artifact bytes against the included manifest before conversion. The inference executor needs no network after conversion.
 
 ```bash
 scripts/setup.sh cuda
@@ -19,7 +19,7 @@ scripts/baselines.sh llama results/local
 
 Reproducing all runs requires disk space for model inputs, their converted copies, the CUDA toolkit, and optional baselines. The PyTorch install uses a disk-backed temporary directory. For standard toolkit installs already on PATH, run `scripts/setup.sh` without the CUDA argument. For another GPU configure the CUDA architecture directly with CMake. Keep the same source revision and CUDA implementation for comparisons. With an existing checkout after a restart, reuse intact checkpoints and build directories. An incremental build reports when the binaries are already current.
 
-Keep the laptop on its normal AC power profile, identify other GPU activity, and record thermal state if extending the results. The archived run used a shared WSL host. GPU work from NanoInfer and the independent baselines was serialized. CPU contention and dynamic GPU clocks still affect timings. Record new sessions with their workload and environment JSON.
+Keep the laptop on its normal AC power profile, identify other GPU activity, and record thermal state if extending the results. The archived run used a shared WSL host. GPU work from CUDA-Accelerated LLM Inference Engine and the independent baselines was serialized. CPU contention and dynamic GPU clocks still affect timings. Record new sessions with their workload and environment JSON.
 
 To reproduce NVIDIA profiling, put `nsys`, `ncu`, and Compute Sanitizer on PATH or set the script overrides below. WSL exposes several NVIDIA tools with driver-dependent capabilities. See the [NVIDIA CUDA on WSL guide](https://docs.nvidia.com/cuda/wsl-user-guide/).
 

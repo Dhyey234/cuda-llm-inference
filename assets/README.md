@@ -1,4 +1,4 @@
-# NanoInfer figures
+# CUDA-Accelerated LLM Inference Engine figures
 
 | Engineering diagrams | Measured figures |
 |---|---|

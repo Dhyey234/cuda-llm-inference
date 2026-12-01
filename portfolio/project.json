@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "slug": "nanoinfer",
-  "name": "NanoInfer",
+  "name": "CUDA-Accelerated LLM Inference Engine",
   "summary": "Native C++ and CUDA decoder inference with independently verified logits, custom projection and attention kernels, and measured precision trade-offs on a 4 GB laptop GPU.",
   "platform": "NVIDIA GeForce RTX 3050 Ti Laptop GPU, WSL2",
   "models": [

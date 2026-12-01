@@ -102,7 +102,7 @@
     }
   ],
   "qualifications": [
-    "Peak bytes count NanoInfer's live device allocations, including temporary packing buffers.",
+    "Peak bytes count CUDA-Accelerated LLM Inference Engine's live device allocations, including temporary packing buffers.",
     "The FP32 and vector-quant request rows come from separate runs on the same host.",
     "Kernel figures summarize eleven CUDA event batches of thirty repetitions after ten warmup calls.",
     "The roofline uses a nominal FP32 compute ceiling and a measured copy bandwidth.",

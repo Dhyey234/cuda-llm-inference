@@ -2,7 +2,7 @@
 
 `scripts/test.sh` runs deterministic primitive regressions, corrupt checkpoint/CLI rejection checks, and pretrained-model comparisons. The CPU-only workflow uses `scripts/test.sh cpu`. The C++ suite uses fixed seed 806, with double-precision scalar reference calculations for projections, normalization, rotation, and attention. It tests ragged dimensions, partial warp groups, packed all-zero groups, causal reads beyond 128 tokens, grouped-query head mapping, and elementwise tails. Selected argmax tie cases span multiple CUDA blocks.
 
-`tests/models.py` reads the original Safetensors weights via the full-prefix NumPy oracle. The oracle forms the causal matrix and repeats GQA keys explicitly. NanoInfer appends cache entries and uses grouped indexing in device kernels. The test compares five greedy steps and their full vocabulary vectors, compares vectorized and scalar quantized decode, and compares long prefill using two chunk widths and two attention implementations.
+`tests/models.py` reads the original Safetensors weights via the full-prefix NumPy oracle. The oracle forms the causal matrix and repeats GQA keys explicitly. CUDA-Accelerated LLM Inference Engine appends cache entries and uses grouped indexing in device kernels. The test compares five greedy steps and their full vocabulary vectors, compares vectorized and scalar quantized decode, and compares long prefill using two chunk widths and two attention implementations.
 
 | Check | Absolute tolerance or criterion |
 |---|---|

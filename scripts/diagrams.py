@@ -51,7 +51,7 @@ class Figure:
 
 
 def architecture():
-    f = Figure("NanoInfer transformer", "Batch-one causal decoder • Qwen2.5-0.5B path", 510)
+    f = Figure("Transformer decoder architecture", "Batch-one causal decoder • Qwen2.5-0.5B path", 510)
     f.box(36, 135, 139, 64, "Embedding", "tokens → 896")
     f.box(220, 135, 139, 64, "RMSNorm", "attention input")
     f.box(404, 135, 145, 64, "Q / K / V", "biased projections")
