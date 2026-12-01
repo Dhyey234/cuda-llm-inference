@@ -1,0 +1,2 @@
+model,engine,format,kernel,attention,prompt_tokens,generated_tokens,selection,prefill_tokens_per_s,ttft_ms,ttft_p95_ms,decode_tokens_per_s,decode_step_ms,decode_step_p95_ms,load_ms,peak_bytes,allocated_bytes
+qwen,nano-cpu,f32,tiled,classic,32,17,host,3.1194649906977068,10258.3106,11678.7143,2.262451052931994,434.154831,487.600404,0.4616,4037632,4037632

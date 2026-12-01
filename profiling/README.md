@@ -8,4 +8,6 @@ The trace contained no device-kernel or device-memory activities. Nsight Compute
 
 CUDA event microbenchmarks still measured isolated kernels on the GPU. The compiled register counts, measured 128 MiB copy bandwidth and device specifications support the [optimization analysis](../OPTIMIZATION.md). They do not substitute for hardware counters. Host AddressSanitizer and UndefinedBehaviorSanitizer passed for the CPU primitives, malformed-model checks and TinyStories inference.
 
+The post-restart attempts reproduced the same profiling limits. The sanitizer stopped at memcheck, so racecheck and initcheck remained unrun. [Repeat profile status](../results/restart/profile-status.json)
+
 Run `profiling/run.sh` with `sanitizer`, `systems`, or `compute` to reproduce each attempt. To regenerate the API CSV, save the `systems` output and run `python3 profiling/export.py PATH_TO_LOG results/profile-api.csv`.

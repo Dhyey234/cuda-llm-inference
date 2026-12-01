@@ -2,6 +2,8 @@
 
 The measured target was an RTX 3050 Ti Laptop GPU, compute capability 8.6, with 4,096 MiB VRAM, Windows driver 596.71, and CUDA Toolkit 12.8.93. The WSL guest reported an Intel Core i7-11370H and 15 GiB of memory. Measurements were collected November 30, 2026 under a shared WSL workload.
 
+A separate post-restart session repeated the benchmark matrix. Its timing and allocation comparisons are recorded alongside the original evidence. [Post-restart results](results/restart/README.md)
+
 ## End to end
 
 Qwen2.5-0.5B, batch one, **128 input tokens**, 17 generated tokens. Seven measured trials followed two warm-up trials. The first generated token uses the prompt logits. Sixteen subsequent tokens make up timed decode.

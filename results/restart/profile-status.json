@@ -1,0 +1,31 @@
+{
+  "nsys": {
+    "version": "2025.1.3.140",
+    "scope": "TinyStories Q4, one warmup and one measured 8-token generation, including startup and shutdown",
+    "runtime_api_trace": "profile-api.csv",
+    "device_kernel_trace": "no device kernel activities in the exported trace",
+    "device_memory_trace": "no device memory activities in the exported trace",
+    "exit_code": 0
+  },
+  "ncu": {
+    "version": "2025.1.1.0",
+    "status": "ERR_NVGPUCTRPERM",
+    "message": "The user does not have permission to access NVIDIA GPU Performance Counters on the target device 0.",
+    "exit_code": 1
+  },
+  "compute_sanitizer": {
+    "version": "2025.1.0.0",
+    "status": "instrumentation unavailable",
+    "message": "Failed to initialize WDDM debugger interface.",
+    "exit_code": 99,
+    "attempted": "memcheck",
+    "skipped": [
+      "racecheck",
+      "initcheck"
+    ]
+  },
+  "host_asan_ubsan": {
+    "exit_code": 0,
+    "scope": "CPU primitives, malformed-model and CLI checks, and TinyStories NumPy parity"
+  }
+}

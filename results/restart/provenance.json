@@ -1,0 +1,38 @@
+{
+  "measurement_date": "2026-11-30",
+  "timezone": "America/New_York",
+  "distribution": "Ubuntu 26.04.1 LTS",
+  "cuda_toolkit": "12.8.93",
+  "cuda_architecture": 86,
+  "cuda_host_compiler": "GCC 13.4.0",
+  "cpu_compiler": "GCC 15.2.0",
+  "python": "3.14.4",
+  "numpy": "2.5.5",
+  "max_compilation_workers": 2,
+  "builds_reused": [
+    "build",
+    "build-cpu",
+    "build-asan"
+  ],
+  "artifact_sha256": {
+    "models/cache/tiny/model.nano": "06d23db9cf5858ec7f20195cddacfcc614daee44c20aafe153c39c9d86bc1c29",
+    "models/cache/qwen/model.nano": "39ab32a4055f8301f631485d8095d3fd8153297874d4686b3c3fe85446047813",
+    "models/cache/qwen/model-f32.gguf": "f29d706e13396453edd2289266fd0b8e0801ad53a210e5597c0a40a96276fc3e",
+    "build/nanoinfer": "48e2432da27d3afab07cf98fa468ccc6018f04802d69adc0d10d85149b4997d3",
+    "build/nanoinfer_kernels": "b8564f80cd1ca726bbda11d0eecf70c996c33581ec795258007b8b1e6a4b664f",
+    "build-cpu/nanoinfer": "f385035fa39087a0f92dd616dc7921e57154205bde3b87770b280b12ea1e6912",
+    "build-asan/nanoinfer": "ebfe2c4404bb3635de9fac5eeb556c4212b618c82175a66ba07259efa1e4dd36"
+  },
+  "build_types": {
+    "build": "Release",
+    "build-cpu": "Release",
+    "build-asan": "RelWithDebInfo"
+  },
+  "kernel_csv_completed_at": "2026-11-30T21:12:54.906132-05:00",
+  "baselines": {
+    "torch": "2.9.1+cu128",
+    "transformers": "5.4.0",
+    "llama_cpp_release": "b12870",
+    "llama_cpp_revision": "c2d2fc6a1066f773b57ff63d4aaec32132240186"
+  }
+}
